@@ -1,0 +1,38 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Data files & intermediate outputs
+*.csv
+gap_category_urls.txt
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Logs & temp files
+*.log
+gap_scrape_progress_*.log
+gap_worker_*.stdout.log
+gap_catalog_raw_*.csv
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Tool / IDE specific
+.claude/
+.idea/
+.vscode/
+*.swp
+*.swo
